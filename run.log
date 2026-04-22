@@ -1,0 +1,42 @@
+2026-04-22 11:03:52,587 - INFO - Job started
+2026-04-22 11:03:52,590 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:03:52,634 - ERROR - Missing close column
+2026-04-22 11:05:37,036 - INFO - Job started
+2026-04-22 11:05:37,037 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:05:37,051 - ERROR - Missing close column
+2026-04-22 11:06:35,516 - INFO - Job started
+2026-04-22 11:06:35,517 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:06:35,538 - ERROR - Missing close column
+2026-04-22 11:07:18,293 - INFO - Job started
+2026-04-22 11:07:18,295 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:07:18,320 - ERROR - Missing close column
+2026-04-22 11:07:29,548 - INFO - Job started
+2026-04-22 11:07:29,549 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:07:29,567 - ERROR - Missing close column
+2026-04-22 11:09:19,487 - INFO - Job started
+2026-04-22 11:09:19,488 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:09:19,502 - ERROR - Missing close column
+2026-04-22 11:09:50,307 - INFO - Job started
+2026-04-22 11:09:50,308 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:09:50,323 - ERROR - Missing close column
+2026-04-22 11:10:12,937 - INFO - Job started
+2026-04-22 11:10:12,938 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:10:12,952 - ERROR - Missing close column
+2026-04-22 11:11:27,372 - INFO - Job started
+2026-04-22 11:11:27,373 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:11:27,376 - ERROR - bad delimiter value
+2026-04-22 11:12:48,035 - INFO - Job started
+2026-04-22 11:12:48,036 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:12:48,050 - ERROR - Length mismatch: Expected axis has 1 elements, new values have 7 elements
+2026-04-22 11:14:14,593 - INFO - Job started
+2026-04-22 11:14:14,594 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:14:14,630 - INFO - Rows loaded: 10000
+2026-04-22 11:14:14,642 - INFO - Rolling mean computed
+2026-04-22 11:14:14,661 - ERROR - '>' not supported between instances of 'str' and 'float'
+2026-04-22 11:15:56,898 - INFO - Job started
+2026-04-22 11:15:56,900 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 11:15:56,955 - INFO - Rows loaded: 10000
+2026-04-22 11:15:56,957 - INFO - Rolling mean computed
+2026-04-22 11:15:56,965 - INFO - Signal generated
+2026-04-22 11:15:56,968 - INFO - Metrics written
+2026-04-22 11:15:56,968 - INFO - Job completed successfully
